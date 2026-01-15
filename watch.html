@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nonton Anime - AnimeFlix</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/watch.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="liquid-bg">
+        <div class="liquid-shape"></div>
+        <div class="liquid-shape"></div>
+        <div class="liquid-shape"></div>
+        <div class="liquid-shape"></div>
+        <div class="liquid-shape"></div>
+    </div>
+
+    <header class="glass-header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-play-circle"></i>
+                    <span>AnimeFlix</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Beranda</a></li>
+                    <li><a href="index.html#trending"><i class="fas fa-fire"></i> Trending</a></li>
+                    <li><a href="#episodes"><i class="fas fa-list-ol"></i> Episode</a></li>
+                    <li><a href="#recommendations"><i class="fas fa-thumbs-up"></i> Rekomendasi</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="index.html" class="btn-login"><i class="fas fa-arrow-left"></i> Kembali</a>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="watch-container">
+        <div class="container">
+            <div class="watch-content">
+                <div class="player-section">
+                    <div class="video-container glass-card">
+                        <div class="video-player" id="video-player">
+                            <video id="anime-video" controls poster="assets/thumbnails/demon-slayer.jpg">
+                                <source src="assets/video/demon-slayer-preview.mp4" type="video/mp4">
+                                Browser Anda tidak mendukung pemutar video.
+                            </video>
+                        </div>
+                        <div class="video-controls">
+                            <button id="play-pause" class="control-btn"><i class="fas fa-play"></i></button>
+                            <div class="progress-container">
+                                <input type="range" id="progress-bar" min="0" max="100" value="0">
+                                <div class="time-display">
+                                    <span id="current-time">00:00</span> / <span id="duration">00:00</span>
+                                </div>
+                            </div>
+                            <button id="fullscreen" class="control-btn"><i class="fas fa-expand"></i></button>
+                            <button id="volume-btn" class="control-btn"><i class="fas fa-volume-up"></i></button>
+                            <input type="range" id="volume-bar" min="0" max="100" value="80">
+                        </div>
+                    </div>
+                    
+                    <div class="video-info glass-card">
+                        <div class="video-header">
+                            <h1 id="anime-title">Demon Slayer: Kimetsu no Yaiba</h1>
+                            <div class="video-meta">
+                                <span class="rating"><i class="fas fa-star"></i> <span id="anime-rating">8.7</span>/10</span>
+                                <span class="year"><i class="fas fa-calendar"></i> <span id="anime-year">2019</span></span>
+                                <span class="episodes"><i class="fas fa-play-circle"></i> <span id="anime-episodes">55</span> Episode</span>
+                                <span class="status"><i class="fas fa-check-circle"></i> Selesai</span>
+                            </div>
+                        </div>
+                        
+                        <div class="anime-synopsis-full">
+                            <h3><i class="fas fa-info-circle"></i> Sinopsis</h3>
+                            <p id="anime-synopsis">Tanjiro Kamado bergabung dengan Demon Slayer Corps untuk mengembalikan adik perempuannya yang berubah menjadi iblis kembali menjadi manusia dan membalaskan dendam keluarganya yang dibantai iblis.</p>
+                        </div>
+                        
+                        <div class="anime-details">
+                            <div class="detail-item">
+                                <h4><i class="fas fa-user"></i> Studio</h4>
+                                <p id="anime-studio">Ufotable</p>
+                            </div>
+                            <div class="detail-item">
+                                <h4><i class="fas fa-tags"></i> Genre</h4>
+                                <div class="genre-list" id="anime-genres">
+                                    <span class="genre-tag">Action</span>
+                                    <span class="genre-tag">Fantasy</span>
+                                    <span class="genre-tag">Adventure</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <h4><i class="fas fa-microphone"></i> Pengisi Suara</h4>
+                                <p id="anime-va">Natsuki Hanae, Akari Kito, Hiro Shimono</p>
+                            </div>
+                            <div class="detail-item">
+                                <h4><i class="fas fa-film"></i> Season</h4>
+                                <p id="anime-season">Spring 2019</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sidebar">
+                    <div class="episode-list glass-card" id="episodes">
+                        <div class="section-header">
+                            <h3><i class="fas fa-list-ol"></i> Daftar Episode</h3>
+                            <div class="episode-filter">
+                                <select id="season-select">
+                                    <option value="1">Season 1</option>
+                                    <option value="2">Season 2</option>
+                                    <option value="3">Movie</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="episodes-container">
+                            <div class="episode-item active">
+                                <div class="episode-number">01</div>
+                                <div class="episode-info">
+                                    <h4>Kekejaman</h4>
+                                    <p>Tanjiro kembali ke rumah dan menemukan keluarganya dibantai iblis...</p>
+                                    <div class="episode-meta">
+                                        <span><i class="far fa-clock"></i> 24 min</span>
+                                        <span><i class="far fa-calendar"></i> 06 Apr 2019</span>
+                                    </div>
+                                </div>
+                                <button class="play-episode"><i class="fas fa-play"></i></button>
+                            </div>
+                        </div>
+                        <button class="btn-load-more">Muat Lebih Banyak Episode</button>
+                    </div>
+                    
+                    <div class="recommendations glass-card" id="recommendations">
+                        <h3><i class="fas fa-thumbs-up"></i> Rekomendasi</h3>
+                        <div class="recommendation-list">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/player.js"></script>
+    <script src="js/data.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+.anime-grid {
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 22px;
+}
+
+.anime-card {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  cursor: pointer;
+
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(16px);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.anime-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+.anime-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.anime-info {
+  padding: 10px;
+}
+
+.anime-info h3 {
+  font-size: 0.95rem;
+}
+
+.anime-info span {
+  font-size: 0.75rem;
+  opacity: 0.8;
+}

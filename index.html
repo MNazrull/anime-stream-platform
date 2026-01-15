@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeFlix - Stream Anime Gratis</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="liquid-bg">
+        <div class="liquid-shape"></div>
+        <div class="liquid-shape"></div>
+        <div class="liquid-shape"></div>
+        <div class="liquid-shape"></div>
+        <div class="liquid-shape"></div>
+    </div>
+
+    <header class="glass-header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-play-circle"></i>
+                    <span>AnimeFlix</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Beranda</a></li>
+                    <li><a href="#"><i class="fas fa-fire"></i> Trending</a></li>
+                    <li><a href="#"><i class="fas fa-calendar-alt"></i> Jadwal</a></li>
+                    <li><a href="#"><i class="fas fa-list"></i> Koleksi</a></li>
+                    <li><a href="#"><i class="fas fa-user-circle"></i> Profil</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <div class="search-container">
+                        <input type="text" id="search-input" placeholder="Cari anime...">
+                        <button id="search-btn"><i class="fas fa-search"></i></button>
+                    </div>
+                    <a href="login.html" class="btn-login">Masuk</a>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-container"> 
+                <div class="hero-content">
+                    <h1 class="hero-title">Streaming Anime <span class="highlight">Terlengkap</span></h1>
+                    <p class="hero-subtitle">Nikmati ribuan judul anime dengan kualitas HD, subtitle Indonesia, dan tanpa iklan.</p>
+                    <div class="hero-buttons">
+                        <a href="#trending" class="btn-primary">Jelajahi Sekarang <i class="fas fa-arrow-right"></i></a>
+                        <a href="#trending" class="btn-secondary"><i class="fas fa-play"></i> Tonton Gratis</a>
+                    </div>
+                </div>
+                <div class="hero-anime-card glass-card">
+                    <div class="anime-badge">TRENDING</div>
+                    <img src="img/thumbanails/demon-slayer.png" alt="Demon Slayer" class="hero-anime-img">
+                    <div class="hero-anime-info">
+                        <h3>Demon Slayer: Kimetsu no Yaiba</h3>
+                        <div class="anime-meta">
+                            <span><i class="fas fa-star"></i> 8.7/10</span>
+                            <span><i class="fas fa-calendar"></i> 2021</span>
+                            <span><i class="fas fa-tag"></i> Action, Fantasy</span>
+                        </div>
+                        <p class="anime-synopsis">Tanjiro Kamado bergabung dengan Demon Slayer Corps untuk mengembalikan adik perempuannya yang berubah menjadi iblis kembali menjadi manusia...</p>
+                        <a href="watch.html?id=1" class="btn-watch-now"><i class="fas fa-play"></i> Tonton Sekarang</a>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    </section>
+
+    <main class="container main-content">
+
+        <section class="filter-section">
+            <h2 class="section-title">Filter Anime</h2>
+            <div class="filter-container">
+                <div class="filter-group">
+                    <label for="genre-filter"><i class="fas fa-filter"></i> Genre</label>
+                    <select id="genre-filter" class="filter-select">
+                        <option value="all">Semua Genre</option>
+                        <option value="action">Action</option>
+                        <option value="adventure">Adventure</option>
+                        <option value="fantasy">Fantasy</option>
+                        <option value="romance">Romance</option>
+                        <option value="comedy">Comedy</option>
+                        <option value="drama">Drama</option>
+                        <option value="sci-fi">Sci-Fi</option>
+                        <option value="slice-of-life">Slice of Life</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="season-filter"><i class="fas fa-calendar"></i> Season</label>
+                    <select id="season-filter" class="filter-select">
+                        <option value="all">Semua Season</option>
+                        <option value="spring">Spring 2024</option>
+                        <option value="summer">Summer 2024</option>
+                        <option value="fall">Fall 2023</option>
+                        <option value="winter">Winter 2023</option>
+                        <option value="2022">2022</option>
+                        <option value="2021">2021</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="sort-filter"><i class="fas fa-sort"></i> Urutkan</label>
+                    <select id="sort-filter" class="filter-select">
+                        <option value="a-z">A-Z</option>
+                        <option value="z-a">Z-A</option>
+                        <option value="rating">Rating Tertinggi</option>
+                        <option value="release-date">Tanggal Rilis</option>
+                    </select>
+                </div>
+                <button id="apply-filter" class="btn-filter">Terapkan Filter</button>
+            </div>
+        </section>
+
+        <section class="anime-section" id="trending">
+            <div class="section-header">
+                <h2 class="section-title">Anime Terpopuler</h2>
+                <div class="section-controls">
+                    <button class="nav-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="nav-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+            <div class="anime-grid" id="anime-grid">
+            </div>
+        </section>
+
+        <section class="season-section">
+            <h2 class="section-title">Season Terbaru</h2>
+            <div class="season-tabs">
+                <button class="season-tab active" data-season="spring">Spring 2024</button>
+                <button class="season-tab" data-season="winter">Winter 2023</button>
+                <button class="season-tab" data-season="fall">Fall 2023</button>
+                <button class="season-tab" data-season="summer">Summer 2023</button>
+            </div>
+            <div class="season-grid" id="season-grid">
+            </div>
+        </section>
+
+        <section class="search-results-section" id="search-results" style="display: none;">
+            <h2 class="section-title">Hasil Pencarian</h2>
+            <div class="search-results-grid" id="search-results-grid">
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-play-circle"></i>
+                    <span>AnimeFlix</span>
+                    <p>Platform streaming anime terlengkap dengan kualitas terbaik.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Tautan Cepat</h3>
+                    <a href="index.html">Beranda</a>
+                    <a href="#">Trending</a>
+                    <a href="#">Jadwal</a>
+                    <a href="login.html">Masuk</a>
+                    <a href="register.html">Daftar</a>
+                </div>
+                <div class="footer-social">
+                    <h3>Ikuti Kami</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AnimeFlix. Hak cipta dilindungi undang-undang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/data.js"></script>
+</body>
+</html>
